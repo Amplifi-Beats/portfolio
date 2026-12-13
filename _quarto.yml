@@ -1,0 +1,33 @@
+project:
+  type: website
+  resources:
+    - "CNAME"
+    - "assets/audio/*"
+    - "assets/papers/*"
+    - "assets/thumbnails/*"
+
+execute:
+  freeze: auto
+
+website:
+  title: "Jack's Portfolio"
+  site-url: "https://portfolio.amplifi.productions"
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - href: projects.qmd
+        text: Projects
+      - href: cv.qmd
+        text: CV
+    right:
+      - text: "amplifi.productions"
+        href: https://amplifi.productions
+      - icon: github
+        href: https://github.com/YOUR_USERNAME
+
+format:
+  html:
+    theme: cosmo
+    toc: true
+    code-copy: true
